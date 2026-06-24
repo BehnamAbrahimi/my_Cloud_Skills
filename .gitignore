@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.json
+!package.json
+.venv/
+venv/
+*.log
+.DS_Store
